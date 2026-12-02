@@ -1,15 +1,15 @@
 {
   "status": "healthy",
-  "generated_at": "2026-11-30T19:00:52.823122+00:00",
-  "last_successful_update": "2026-11-30T19:00:52.823122+00:00",
+  "generated_at": "2026-12-02T02:09:28.008180+00:00",
+  "last_successful_update": "2026-12-02T02:09:28.008180+00:00",
   "schedule": "daily",
   "provider": "Google News RSS",
   "requests_attempted": 12,
   "requests_succeeded": 12,
-  "raw_records_received": 154,
-  "validated_records_received": 82,
-  "dataset_records": 4491,
+  "raw_records_received": 129,
+  "validated_records_received": 63,
+  "dataset_records": 4506,
   "dataset_start": "2025-09-05",
-  "dataset_end": "2026-11-30",
+  "dataset_end": "2026-12-01",
   "errors": []
 }
